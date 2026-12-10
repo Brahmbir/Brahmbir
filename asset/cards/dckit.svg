@@ -1,0 +1,18 @@
+<svg viewBox="0 0 600 260" width="600" height="260" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0b0f1a"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+<clipPath id="c"><rect x="6" y="6" width="588" height="248" rx="22"/></clipPath>
+</defs>
+<style>text{font-family:'Fira Code',Consolas,monospace}.n{fill:#22d3ee;font-size:14px;letter-spacing:3px}.h{fill:#f1f5f9;font-size:34px;font-weight:700}.d{fill:#94a3b8;font-size:14px}.t{fill:#22d3ee;font-size:11px}</style>
+<g clip-path="url(#c)">
+<rect width="600" height="260" fill="#0b0f1a"/><rect width="600" height="260" fill="url(#g)"/>
+<circle cx="560" cy="40" r="150" fill="url(#o)"><animate attributeName="r" values="150;190;150" dur="6s" repeatCount="indefinite"/></circle>
+<text x="32" y="56" class="n">01 / PROJECT</text>
+<text x="32" y="108" class="h">DCKit</text>
+<text x="32" y="142" class="d">Modular developer console for Godot 4: lexer, parser, analyzer</text><text x="32" y="164" class="d">and executor, with syntax-highlighted input and autocomplete.</text><text x="32" y="186" class="d">Demo and docs included.</text><rect x="32" y="220" width="80" height="24" rx="12" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".5"/><text x="72.0" y="236" text-anchor="middle" class="t">Godot 4</text><rect x="120" y="220" width="88" height="24" rx="12" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".5"/><text x="164.0" y="236" text-anchor="middle" class="t">GDScript</text><rect x="216" y="220" width="80" height="24" rx="12" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".5"/><text x="256.0" y="236" text-anchor="middle" class="t">Next.js</text>
+<text x="568" y="236" text-anchor="end" class="n" font-size="20">↗</text>
+</g>
+<rect x="6" y="6" width="588" height="248" rx="22" fill="none" stroke="url(#b)" stroke-width="2"/>
+</svg>

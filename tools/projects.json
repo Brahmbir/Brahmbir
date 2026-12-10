@@ -1,0 +1,79 @@
+{
+  "cards": [
+    {
+      "file": "dckit",
+      "size": "W",
+      "num": "01",
+      "title": "DCKit",
+      "accent": "#22d3ee",
+      "url": "https://github.com/Brahmbir/DCKit",
+      "desc": "Modular developer console for Godot 4: lexer, parser, analyzer and executor, with syntax-highlighted input and autocomplete.",
+      "tags": [
+        { "label": "Godot 4", "icon": "godotengine" },
+        { "label": "GDScript" }
+      ]
+    },
+    {
+      "file": "portfolio_site",
+      "size": "T",
+      "num": "02",
+      "title": "Brahmbir.dev",
+      "accent": "#818cf8",
+      "url": "https://brahmbir.dev/",
+      "desc": "Next.js portfolio with SSR, Framer Motion and strong SEO.",
+      "tags": [
+        { "label": "Next.js", "icon": "nextdotjs" },
+        { "label": "Framer", "icon": "framer" }
+      ]
+    },
+    {
+      "file": "game_project",
+      "size": "S",
+      "num": "03",
+      "title": "Game Project",
+      "accent": "#f472b6",
+      "url": "https://github.com/Brahmbir/DCKitDemo",
+      "desc": "Hobby game. Describe the core mechanic in one line.",
+      "tags": [
+        { "label": "Game Dev" },
+        { "label": "Godot 4", "icon": "godotengine" }
+      ]
+    },
+    {
+      "file": "card-4",
+      "size": "S",
+      "num": "04",
+      "title": "Portfolio",
+      "accent": "#4ade80",
+      "url": "https://brahmbir.dev/",
+      "desc": "Next.js portfolio with SSR, Framer Motion and strong SEO.",
+      "tags": [
+        { "label": "Next.js", "icon": "nextdotjs" },
+        { "label": "Framer", "icon": "framer" }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "file": "link-github",
+      "title": "GitHub",
+      "icon": "github",
+      "accent": "#e2e8f0",
+      "url": "https://github.com/Brahmbir"
+    },
+    {
+      "file": "link-dckit_docs",
+      "title": "DCKit Docs",
+      "icon": "docs",
+      "accent": "#22d3ee",
+      "url": "https://github.com/Brahmbir/DCKitDemo"
+    },
+    {
+      "file": "link-dckit_demo",
+      "title": "GEDIT",
+      "icon": "txt:GE",
+      "accent": "#818cf8",
+      "url": "https://brahmbir.github.io/GEDIT-graph-editor-/"
+    }
+  ]
+}

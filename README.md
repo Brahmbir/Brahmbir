@@ -1,86 +1,44 @@
-<!-- Heading -->
-<h3 align="center"><img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> Hi there! I'm Brahmbir Singh, Software Developer</h3>
-
-<!-- Profile Views -->
-
 <p align="center">
- <a href="https://brahmbir.vercel.app">
- <img src="https://img.shields.io/badge/PORTFOLIO-E34F26?style=for-the-badge&color=red" />
-  </a> &nbsp; &nbsp; <a href="https://linkedin.com/in/brahm-bir-singh-6a9115245">  
-  <img src ="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="./asset/hero.svg" alt="Brahmbir Singh" width="100%" />
 </p>
 
- <!--  About section -->
+<p align="center">
+  <a href="https://brahmbir.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0b0f1a?style=for-the-badge&logo=vercel&logoColor=22d3ee&labelColor=0b0f1a&color=22d3ee" /></a>
+  <a href="https://linkedin.com/in/brahm-bir-singh-6a9115245"><img src="https://img.shields.io/badge/LINKEDIN-0b0f1a?style=for-the-badge&logo=biolink&logoColor=818cf8&labelColor=0b0f1a&color=818cf8" /></a>
+  <a href="https://instagram.com/brahmbirs"><img src="https://img.shields.io/badge/INSTAGRAM-0b0f1a?style=for-the-badge&logo=instagram&logoColor=f472b6&labelColor=0b0f1a&color=f472b6" /></a>
+</p>
 
-<img align="right" width="200" height="auto" alt="code the cool stuff GIF" src="https://media.giphy.com/media/RK5KD6UcUpAt92zZvt/giphy.gif" />
+<p align="center">
+  <img src="./asset/mission.svg" alt="Mission briefing" width="100%" />
+</p>
 
-I'm a code enthusiast and a student of the mystical arts of software development. I speak fluent React.js and Next.js, turning caffeine into code since 2018. 🚀
+## 🕹️ Loadout
 
-In addition to my coding pursuits, I indulge in game development as a hobby, exploring the realms of creativity and interactivity
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,rust,cpp&theme=dark" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,prisma&theme=dark" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,linux,docker,vite,blender,postman&theme=dark" /><br/>
+  <sub>+ SQL · Hono.js</sub>
+</p>
 
-I've got a black belt in Rust, can speak Pythonic poetry, JavaScript jazz, and C++ in iambic pentameter. When bugs see me coming, they check themselves into digital therapy. 🐞💻
+## 🎯 Recent missions
 
-<!-- --- -->
+<table style="border-collapse: collapse; border: none;" >
+  <tr>
+    <td colspan="2"><a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/cards/dckit.svg" /></a></td>
+    <td rowspan="2"><a href="https://brahmbir.dev/"><img src="./asset/cards/portfolio_site.svg" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="#"><img src="./asset/cards/game_project.svg" /></a></td>
+    <td><a href="https://brahmbir.github.io/GEDIT-graph-editor-/"><img src="./asset/cards/gedit.svg" /></a></td>
+  </tr>
+</table>
 
-<!-- - **For my website**
+<p align="center">Full mission log → <a href="https://brahmbir.github.io"><b>brahmbir.github.io</b></a></p>
 
-  > Visit [https://brahmbir.vercel.app](https://brahmbir.vercel.app)
+## 📈 Player stats
 
-- **For list of all projects**
-  > Visit [https://brahmbir.github.io](https://brahmbir.github.io)
-
---- -->
-
-## 📫 How to reach me:
-
-| <a href="https://linkedin.com/in/brahm-bir-singh-6a9115245"><img width="30" align="center" src="https://skillicons.dev/icons?i=linkedin&theme=dark" /><p>LinkedIn</p></a> | <a href="https://brahmbir.vercel.app"><img width="30" align="center" src="https://skillicons.dev/icons?i=nextjs&theme=dark" /><p>My Portfolio</p></a> | <a href="https://instagram.com/brahmbirs?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D"><img width="30" align="center" src="https://skillicons.dev/icons?i=instagram&theme=dark" /><p>Instagram</p></a> |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-
-# Recent Projects
-
-| <a href="https://brahmbir.dev/"><img alt="cool stuff here" style="width: 100%;height:100% " src="./asset/projectCard1.svg" /></a> | <a href="https://brahmbir.github.io/GEDIT-graph-editor-/"><img  alt="cool stuff here" style="width: 100%;" src="./asset/projectCard2.svg" /></a> |
-| --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-
-#### For list of all projects, Visit &nbsp;=>&nbsp; [https://brahmbir.github.io](https://brahmbir.github.io)
-
-<br/>
-
-<!--  Skill section -->
-
-## My Skills and Tools 📜
-
-```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
-    BrahmBir-.->|Languages|Lang["`  *Javascript* **Typescript**
-                                    ***HTML*** **CSS**
-                                    SQL **Python**
-                                    Rust ***C++***`"]
-    BrahmBir-.->|Tools|Tool["`  **React.js** *Next.js*
-                                *Express.js*
-                                ***Hono.js*** prisma `"]
-    BrahmBir-.->|Frameworks|Frame["`***VScode*** Blender **Git**
-                                    Linux *Node.js*
-                                     **Vite** Docker
-                                      *Postman*`"]
-```
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-## Github Data
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brahmbir&theme=discord_old_blurple)
-<br/>
-
-**Stats**
-
-[![Barhmbir's GitHub stats](https://github-readme-stats.vercel.app/api?username=brahmbir)](https://github.com/brahmbir)
-
-## What I'm currently learning 📚
-
-- Diving into VS Code's code base
-- Typescript's magic
-- Rust's blazing-fastness
-<!--
--->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brahmbir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f1a" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brahmbir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f1a" />
+</p>

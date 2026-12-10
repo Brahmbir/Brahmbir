@@ -1,0 +1,18 @@
+<svg viewBox="0 0 300 260" width="300" height="260" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#0b0f1a"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#4ade80" stop-opacity=".35"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></radialGradient>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+<clipPath id="c"><rect x="6" y="6" width="288" height="248" rx="22"/></clipPath>
+</defs>
+<style>text{font-family:'Fira Code',Consolas,monospace}.n{fill:#4ade80;font-size:14px;letter-spacing:3px}.h{fill:#f1f5f9;font-size:28px;font-weight:700}.d{fill:#94a3b8;font-size:14px}.t{fill:#4ade80;font-size:11px}</style>
+<g clip-path="url(#c)">
+<rect width="300" height="260" fill="#0b0f1a"/><rect width="300" height="260" fill="url(#g)"/>
+<circle cx="260" cy="40" r="110" fill="url(#o)"><animate attributeName="r" values="110;140;110" dur="6s" repeatCount="indefinite"/></circle>
+<text x="32" y="56" class="n">04 / PROJECT</text>
+<text x="32" y="108" class="h">Game Project</text>
+<text x="32" y="142" class="d">Hobby game. Describe the</text><text x="32" y="164" class="d">core mechanic in one line.</text><rect x="32" y="220" width="88" height="24" rx="12" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".5"/><text x="76.0" y="236" text-anchor="middle" class="t">Game Dev</text>
+<text x="268" y="236" text-anchor="end" class="n" font-size="20">↗</text>
+</g>
+<rect x="6" y="6" width="288" height="248" rx="22" fill="none" stroke="url(#b)" stroke-width="2"/>
+</svg>
