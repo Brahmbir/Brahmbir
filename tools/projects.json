@@ -59,21 +59,21 @@
       "title": "GitHub",
       "icon": "github",
       "accent": "#e2e8f0",
-      "url": "https://github.com/Brahmbir"
+      "url": "https://github.com/Brahmbir/"
     },
     {
       "file": "link-dckit_docs",
       "title": "DCKit Docs",
       "icon": "docs",
       "accent": "#22d3ee",
-      "url": "https://github.com/Brahmbir/DCKitDemo"
+      "url": "https://github.com/Brahmbir/DCKitDemo/"
     },
     {
       "file": "link-dckit_demo",
-      "title": "GEDIT",
-      "icon": "txt:GE",
+      "title": "DCKit Demo",
+      "icon": "demo",
       "accent": "#818cf8",
-      "url": "https://brahmbir.github.io/GEDIT-graph-editor-/"
+      "url": "https://brahmbir.github.io/DCKitDocs/"
     }
   ]
 }

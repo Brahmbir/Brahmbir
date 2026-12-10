@@ -1,0 +1,12 @@
+<svg viewBox="0 0 150 130" width="150" height="130" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#0b0f1a"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#818cf8" stop-opacity=".35"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+<clipPath id="c"><rect x="6" y="6" width="138" height="118" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="150" height="130" fill="#0b0f1a"/><rect width="150" height="130" fill="url(#g)"/>
+<style>text{font-family:'Fira Code',Consolas,monospace}.k{fill:#94a3b8;font-size:11px;letter-spacing:2px}</style>
+<circle cx="75.0" cy="52" r="60" fill="url(#o)"><animate attributeName="r" values="60;78;60" dur="5s" repeatCount="indefinite"/></circle>
+<path transform="translate(53.0 28) scale(1.8333333333333333)" d="M10 11v1 M12 8h8 M15 20v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3 M4 20h16 M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18 M4 8h4 M8.635 10.093A2 2 0 0 1 8 8.631V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-.293.707l-1 1a1 1 0 0 1-1.414 0z" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75.0" y="104" text-anchor="middle" class="k">DCKIT DEMO</text></g><rect x="6" y="6" width="138" height="118" rx="26" fill="none" stroke="url(#b)" stroke-width="2"/></svg>

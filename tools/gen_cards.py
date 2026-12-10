@@ -1,24 +1,14 @@
 import json, textwrap, html, pathlib
 
 ROOT = pathlib.Path(__file__).parent
-OUT = ROOT.parent / "asset/cards"
+OUT = ROOT.parent / "asset/gen"
 ICONS = json.loads((ROOT / "icons.json").read_text())
 DATA = json.loads((ROOT / "projects.json").read_text())
 
-OUT = pathlib.Path(__file__).parent.parent / "asset/cards"
-GAP = 0
 
 # W=wide  T=tall  S=small  I=icon (4 icons fill one S cell)
 SIZES = {"W": (600, 260), "T": (300, 540), "S": (300, 260), "I": (150, 130)}
 MONO = "'Fira Code',Consolas,monospace"
-
-
-CARDS = [
-    dict(file="gedit", size="S", num="03", title="GEDIT", accent="#f472b6",
-         desc="Graph editor. Add what it does, who it's for and what was hard.",
-         tags=["JavaScript", "Graphs"]),
-]
-
 
 def glyph(key, x, y, size, fill):
     if key.startswith("txt:"):
@@ -26,8 +16,11 @@ def glyph(key, x, y, size, fill):
         fs = size * (0.62 if len(t) == 1 else 0.5)
         return (f'<text x="{x+size/2}" y="{y+size/2+fs*0.35}" text-anchor="middle" font-family="{MONO}" '
                 f'font-weight="700" font-size="{fs:.1f}" fill="{fill}">{t}</text>')
-    return f'<path transform="translate({x} {y}) scale({size/24})" d="{ICONS[key]["path"]}" fill="{fill}"/>'
-
+    
+    i = ICONS[key]
+    look = (f'fill="none" stroke="{fill}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+            if i.get("stroke") else f'fill="{fill}"')
+    return f'<path transform="translate({x} {y}) scale({size/24})" d="{i["path"]}" {look}/>'
 
 def head(w, h, a, rx):
     return f'''<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" xmlns="http://www.w3.org/2000/svg">
@@ -79,7 +72,7 @@ def icon(l):
 <text x="{w/2}" y="{h-26}" text-anchor="middle" class="k">{html.escape(l["title"].upper())}</text>''' + tail(w, h, 26))
 
 def img(name, w, h):
-    return f'<img src="./asset/{name}.svg" width="{w}" height="{h}" />'
+    return f'<img src="./asset/gen/{name}.svg" width="{w}" height="{h}" />'
 
 def link(url, inner):
     return f'<a href="{url}">{inner}</a>'
@@ -109,5 +102,5 @@ snippet = f'''<table>
 {chr(10).join("  " + link(l["url"], img(l["file"], *SIZES["I"])) for l in links)}
 </p>
 '''
-(ROOT / "snippet.md").write_text(snippet, encoding="utf-8")
+(ROOT.parent / "snippet.md").write_text(snippet, encoding="utf-8")
 print(f"{len(cards)} cards, {len(links)} icons -> asset/, snippet.md")
