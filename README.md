@@ -42,11 +42,11 @@
 ## 🛰️ Mission intel
 
 <p align="center">
-  <img src="./asset/metric/github-metrics.svg" alt="GitHub metrics" width="100%" />
+  <img src="./asset/metric/github-metrics.svg" alt="GitHub metrics"/>
 </p>
 
 ## 🎮 Gaming intel
 
 <p align="center">
-  <img src="./asset/metric/github-metrics-steam.svg" alt="Steam activity" width="100%" />
+  <img src="./asset/metric/github-metrics-steam.svg" alt="Steam activity"/>
 </p>

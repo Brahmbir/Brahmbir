@@ -14,9 +14,22 @@ jobs:
       - name: GitHub metrics
         uses: lowlighter/metrics@latest
         with:
+          # Your GitHub token
+          # The following scopes are required:
+          #  - public_access (default scope)
+          # The following additional scopes may be required:
+          #  - read:org      (for organization related metrics)
+          #  - read:user     (for user related data)
+          #  - read:packages (for some packages related data)
+          #  - repo          (optional, if you want to include private repositories)
           token: ${{ secrets.METRICS_TOKEN }}
           filename: asset/metric/github-metrics.svg
+          # Options
+          user: brahmbir
           template: classic
+          base: header, repositories, metadata
+          config_timezone: Asia/Calcutta
+
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_languages: yes
@@ -32,6 +45,7 @@ jobs:
           plugin_steam: yes
           plugin_steam_token: ${{ secrets.STEAM_TOKEN }}
           plugin_steam_user: "76561199209084875"
-          plugin_steam_sections: player, most-played, recently-played
-          plugin_steam_games_limit: 3
-          plugin_steam_recent_games_limit: 3
+          plugin_steam_achievements_limit: 2
+          plugin_steam_games_limit: 1
+          plugin_steam_playtime_threshold: 0
+          plugin_steam_recent_games_limit: 1
