@@ -1,0 +1,37 @@
+name: Metrics
+on:
+  schedule: [{ cron: "0 0 * * *" }]
+  workflow_dispatch:
+  push: { branches: ["main", "master"] }
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+    permissions:
+      contents: write
+    steps:
+      - name: GitHub metrics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: asset/metric/github-metrics.svg
+          template: classic
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+
+      - name: Steam activity
+        uses: lowlighter/metrics@latest
+        with:
+          filename: asset/metric/github-metrics-steam.svg
+          token: NOT_NEEDED
+          base: ""
+          plugin_steam: yes
+          plugin_steam_token: ${{ secrets.STEAM_TOKEN }}
+          plugin_steam_user: "76561199209084875"
+          plugin_steam_sections: player, most-played, recently-played
+          plugin_steam_games_limit: 3
+          plugin_steam_recent_games_limit: 3

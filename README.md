@@ -39,9 +39,14 @@
 
 <p align="center">Full mission log → <a href="https://brahmbir.github.io"><b>brahmbir.github.io</b></a></p>
 
-## 📈 Player stats
+## 🛰️ Mission intel
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brahmbir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f1a" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brahmbir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f1a" />
+  <img src="./asset/metric/github-metrics.svg" alt="GitHub metrics" width="100%" />
+</p>
+
+## 🎮 Gaming intel
+
+<p align="center">
+  <img src="./asset/metric/github-metrics-steam.svg" alt="Steam activity" width="100%" />
 </p>
