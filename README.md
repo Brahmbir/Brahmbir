@@ -14,10 +14,10 @@
 
 ## 🕹️ Loadout
 
-<div style="display:flex;flex-warp;align-items:flex-start;justify-content:space-between">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,rust,cpp,md&theme=dark&perline=2" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,prisma,gcp&theme=dark&perline=2" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,git,linux,docker,vite,blender,postman,godot,pnpm&theme=dark&perline=2" /><br/>
+<div>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,rust,cpp,md&theme=dark" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,prisma,gcp&theme=dark" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,linux,docker,vite,blender,postman,godot,pnpm&theme=dark" /><br/>
 </div>
   <sub align="center">+ SQL · Hono.js</sub>
 
