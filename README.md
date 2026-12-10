@@ -14,12 +14,12 @@
 
 ## 🕹️ Loadout
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,rust,cpp&theme=dark" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,prisma&theme=dark" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,git,linux,docker,vite,blender,postman&theme=dark" /><br/>
-  <sub>+ SQL · Hono.js</sub>
-</p>
+<div style="display:flex;flex-warp;align-items:flex-start;justify-content:space-between">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,rust,cpp,md&theme=dark&perline=2" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,prisma,gcp&theme=dark&perline=2" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,linux,docker,vite,blender,postman,godot,pnpm&theme=dark&perline=2" /><br/>
+</div>
+  <sub align="center">+ SQL · Hono.js</sub>
 
 ## 🎯 Recent missions
 
