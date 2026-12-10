@@ -44,8 +44,9 @@ jobs:
           base: ""
           plugin_steam: yes
           plugin_steam_token: ${{ secrets.STEAM_TOKEN }}
+          plugin_steam_sections: player, recently-played
           plugin_steam_user: "76561199209084875"
           plugin_steam_achievements_limit: 2
           plugin_steam_games_limit: 1
-          plugin_steam_playtime_threshold: 0
+          plugin_steam_playtime_threshold: 2
           plugin_steam_recent_games_limit: 1
