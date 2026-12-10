@@ -23,14 +23,17 @@
 
 ## 🎯 Recent missions
 
-<table style="border-collapse: collapse; border: none;" >
+<table>
   <tr>
-    <td colspan="2"><a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/cards/dckit.svg" /></a></td>
-    <td rowspan="2"><a href="https://brahmbir.dev/"><img src="./asset/cards/portfolio_site.svg" /></a></td>
+    <td colspan="2"><a href="https://github.com/Brahmbir/DCKit"><img src="./asset/gen/dckit.svg" width="600" height="260" /></a></td>
+    <td rowspan="2"><a href="https://brahmbir.dev/"><img src="./asset/gen/portfolio_site.svg" width="300" height="540" /></a></td>
   </tr>
   <tr>
-    <td><a href="#"><img src="./asset/cards/game_project.svg" /></a></td>
-    <td><a href="https://brahmbir.github.io/GEDIT-graph-editor-/"><img src="./asset/cards/gedit.svg" /></a></td>
+    <td><a href="https://github.com/Brahmbir/DCKitDemo"><img src="./asset/gen/game_project.svg" width="300" height="260" /></a></td>
+    <td>
+      <a href="https://github.com/Brahmbir/"><img src="./asset/gen/link-github.svg" width="150" height="130" /></a><a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/gen/link-dckit_docs.svg" width="150" height="130" /></a><br/>
+      <a href="https://github.com/Brahmbir/DCKitDemo/"><img src="./asset/gen/link-dckit_demo.svg" width="150" height="130" /></a>
+    </td>
   </tr>
 </table>
 
