@@ -31,8 +31,21 @@
   <tr>
     <td><a href="https://github.com/Brahmbir/DCKitDemo"><img src="./asset/gen/game_project.svg" width="300" height="260" /></a></td>
     <td>
-      <a href="https://github.com/Brahmbir/"><img src="./asset/gen/link-github.svg" width="150" height="130" /></a><a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/gen/link-dckit_docs.svg" width="150" height="130" /></a><br/>
-      <a href="https://github.com/Brahmbir/DCKitDemo/"><img src="./asset/gen/link-dckit_demo.svg" width="150" height="130" /></a>
+        <table>
+          <tr>
+            <td>
+              <a href="https://github.com/Brahmbir/"><img src="./asset/gen/link-github.svg" width="150" height="130" /></a>
+            </td>
+            <td>
+              <a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/gen/link-dckit_docs.svg" width="150" height="130" /></a>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a href="https://github.com/Brahmbir/DCKitDemo/"><img src="./asset/gen/link-dckit_demo.svg" width="150" height="130" /></a>
+            </td>
+          </tr>
+    </table>
     </td>
   </tr>
 </table>

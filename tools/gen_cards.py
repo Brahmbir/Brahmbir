@@ -8,6 +8,7 @@ DATA = json.loads((ROOT / "projects.json").read_text())
 
 # W=wide  T=tall  S=small  I=icon (4 icons fill one S cell)
 SIZES = {"W": (600, 260), "T": (300, 540), "S": (300, 260), "I": (150, 130)}
+SIZES = {"W": (600, 260), "T": (300, 540), "S": (300, 260), "I": (140, 130)}
 MONO = "'Fira Code',Consolas,monospace"
 
 def glyph(key, x, y, size, fill):

@@ -10,7 +10,7 @@
 </table>
 
 <p>
-  <a href="https://github.com/Brahmbir/"><img src="./asset/gen/link-github.svg" width="150" height="130" /></a>
-  <a href="https://github.com/Brahmbir/DCKitDemo/"><img src="./asset/gen/link-dckit_docs.svg" width="150" height="130" /></a>
-  <a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/gen/link-dckit_demo.svg" width="150" height="130" /></a>
+  <a href="https://github.com/Brahmbir/"><img src="./asset/gen/link-github.svg" width="140" height="130" /></a>
+  <a href="https://github.com/Brahmbir/DCKitDemo/"><img src="./asset/gen/link-dckit_docs.svg" width="140" height="130" /></a>
+  <a href="https://brahmbir.github.io/DCKitDocs/"><img src="./asset/gen/link-dckit_demo.svg" width="140" height="130" /></a>
 </p>

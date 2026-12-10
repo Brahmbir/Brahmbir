@@ -1,12 +1,12 @@
-<svg viewBox="0 0 150 130" width="150" height="130" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 140 130" width="140" height="130" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0b0f1a"/></linearGradient>
 <radialGradient id="o"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
 <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
-<clipPath id="c"><rect x="6" y="6" width="138" height="118" rx="26"/></clipPath>
+<clipPath id="c"><rect x="6" y="6" width="128" height="118" rx="26"/></clipPath>
 </defs>
-<g clip-path="url(#c)"><rect width="150" height="130" fill="#0b0f1a"/><rect width="150" height="130" fill="url(#g)"/>
+<g clip-path="url(#c)"><rect width="140" height="130" fill="#0b0f1a"/><rect width="140" height="130" fill="url(#g)"/>
 <style>text{font-family:'Fira Code',Consolas,monospace}.k{fill:#94a3b8;font-size:11px;letter-spacing:2px}</style>
-<circle cx="75.0" cy="52" r="60" fill="url(#o)"><animate attributeName="r" values="60;78;60" dur="5s" repeatCount="indefinite"/></circle>
-<path transform="translate(53.0 28) scale(1.8333333333333333)" d="M12 5v16 M16 13h2 M16 9h2 M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z M6 13h2 M6 9h2" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="75.0" y="104" text-anchor="middle" class="k">DCKIT DOCS</text></g><rect x="6" y="6" width="138" height="118" rx="26" fill="none" stroke="url(#b)" stroke-width="2"/></svg>
+<circle cx="70.0" cy="52" r="60" fill="url(#o)"><animate attributeName="r" values="60;78;60" dur="5s" repeatCount="indefinite"/></circle>
+<path transform="translate(48.0 28) scale(1.8333333333333333)" d="M12 5v16 M16 13h2 M16 9h2 M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z M6 13h2 M6 9h2" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70.0" y="104" text-anchor="middle" class="k">DCKIT DOCS</text></g><rect x="6" y="6" width="128" height="118" rx="26" fill="none" stroke="url(#b)" stroke-width="2"/></svg>
